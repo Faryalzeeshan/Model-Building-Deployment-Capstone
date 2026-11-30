@@ -1,0 +1,5 @@
+2026-11-30 10:37:27,903 - INFO - Pipeline started.
+2026-11-30 10:37:28,426 - INFO - Step clean_and_enrich succeeded in 0.5s.
+2026-11-30 10:37:28,918 - INFO - Step validate succeeded in 0.5s.
+2026-11-30 10:37:28,928 - INFO - Step 6 loading: wrote /home/hatch/workspace/capstone-model-building/capstone-project/data/cleaned/dataset_final.csv with 1000 rows.
+2026-11-30 10:37:28,928 - INFO - Pipeline finished successfully in 1.0s.

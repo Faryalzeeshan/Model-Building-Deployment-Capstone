@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="420" viewBox="0 0 640 420" font-family="Arial, sans-serif">
+  <rect x="0" y="0" width="640" height="420" fill="#ffffff"/>
+  <text x="320" y="36" text-anchor="middle" font-size="20" font-weight="bold" fill="#222222">Capstone ERD — Customer Data Model</text>
+  <text x="320" y="60" text-anchor="middle" font-size="13" fill="#555555">One table (customers) + one enriched view (customers_final). Mockaroo source data.</text>
+  <!-- customers table -->
+  <g>
+    <rect x="40" y="90" width="250" height="34" fill="#2f5597"/>
+    <text x="165" y="112" text-anchor="middle" font-size="15" font-weight="bold" fill="#ffffff">customers (raw)</text>
+    <rect x="40" y="124" width="250" height="180" fill="#eef3fb" stroke="#2f5597"/>
+    <text x="55" y="150" font-size="13" fill="#222222">PK  CustomerID — INTEGER</text>
+    <text x="55" y="174" font-size="13" fill="#222222">Name — TEXT</text>
+    <text x="55" y="198" font-size="13" fill="#222222">Age — INTEGER (18–70)</text>
+    <text x="55" y="222" font-size="13" fill="#222222">PurchaseAmount — REAL (10–5000)</text>
+    <text x="55" y="246" font-size="13" fill="#222222">Country — TEXT</text>
+    <text x="55" y="270" font-size="13" fill="#222222">Date — DATE</text>
+    <text x="55" y="294" font-size="12" fill="#555555">Source: data/raw/dataset.csv</text>
+  </g>
+  <!-- arrow -->
+  <text x="320" y="205" text-anchor="middle" font-size="22" fill="#2f5597">──▶</text>
+  <text x="320" y="228" text-anchor="middle" font-size="12" fill="#555555">clean + enrich</text>
+  <!-- customers_final table -->
+  <g>
+    <rect x="350" y="90" width="250" height="34" fill="#548235"/>
+    <text x="475" y="112" text-anchor="middle" font-size="15" font-weight="bold" fill="#ffffff">customers_final</text>
+    <rect x="350" y="124" width="250" height="228" fill="#eef6e8" stroke="#548235"/>
+    <text x="365" y="150" font-size="13" fill="#222222">PK  CustomerID — INTEGER</text>
+    <text x="365" y="174" font-size="13" fill="#222222">Name — TEXT</text>
+    <text x="365" y="198" font-size="13" fill="#222222">Age — INTEGER</text>
+    <text x="365" y="222" font-size="13" fill="#222222">PurchaseAmount — REAL</text>
+    <text x="365" y="246" font-size="13" fill="#222222">Country — TEXT</text>
+    <text x="365" y="270" font-size="13" fill="#222222">Date — DATE</text>
+    <text x="365" y="294" font-size="13" font-weight="bold" fill="#222222">age_group — TEXT</text>
+    <text x="365" y="318" font-size="13" font-weight="bold" fill="#222222">purchase_category — TEXT</text>
+    <text x="365" y="342" font-size="12" fill="#555555">Source: data/cleaned/dataset_final.csv</text>
+  </g>
+  <text x="320" y="392" text-anchor="middle" font-size="12" fill="#555555">age_group: Teen / Young Adult / Adult / Senior · purchase_category: Low / Medium / High / VIP</text>
+</svg>
